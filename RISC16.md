@@ -1,0 +1,16 @@
+# Instructions
+
+* Don't forget to add a ```NOP``` after a ```MOVI```.
+* ```JALR``` does not work with a label.
+
+# Simulator
+* When writing instructions in the simulator, you first need to press the ```Assembly``` button at the bottom before you can run it.
+If what is in the ```Content``` column is not the correct opcode for your ASM command, you probably did not press the ```Assembly``` button.
+
+# Online simulator
+* Many students will forget that the online simulator will erase the first ```2n``` lines of any uploaded code, where ```n``` is the number of input registers needed for the exercise.
+* Check you chose the correct exercise.
+
+# Lab
+* By the end of the first lab, you should have
+* Question 3: Don't spend too much time on the graph. The idea is to analyze a full instruction and spot which blocks are active at every half-clock.
