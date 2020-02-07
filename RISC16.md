@@ -14,5 +14,5 @@ If what is in the ```Content``` column is not the correct opcode for your ASM co
 * Check you chose the correct exercise.
 
 # Lab
-* By the end of the first lab, you should have
+* By the end of the first lab, you should have answered up to question 5.
 * Question 3: Don't spend too much time on the graph. The idea is to analyze a full instruction and spot which blocks are active at every half-clock.
