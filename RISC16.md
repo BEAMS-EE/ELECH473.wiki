@@ -17,5 +17,5 @@ If what is in the ```Content``` column is not the correct opcode for your ASM co
 * By the end of the first lab, you should have answered up to question 5.
 * Question 3: Don't spend too much time on the graph. The idea is to analyze a full instruction and spot which blocks are active at every half-clock.
 * Labs 1 & 2: ```risc16.jar``` or ```RiSC16_seq.jar```.
-   Lab 3: ```RiSC16asm.jar```.
-   Lab 4: ```RiSC16_pipeline.jar```.
+Lab 3: ```RiSC16asm.jar```.
+Lab 4: ```RiSC16_pipeline.jar```.
