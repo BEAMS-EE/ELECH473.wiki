@@ -8,6 +8,7 @@
 * When writing instructions in the simulator, you first need to press the ```Assembly``` button at the bottom before you can run it.
 If what is in the ```Content``` column is not the correct opcode for your ASM command, you probably did not press the ```Assembly``` button.
 * Only put ONE ```HALT``` at the end of any code (use BEQ 0,0,<label> to jump to the halt and the end of your code)
+* In the ```REGISTER BANK``` block, ```1``` and ```2``` designate the input operands, ```T``` the destination (a.k.a. target).
 
 # Online simulator
 * Many students will forget that the online simulator will erase the first ```2n``` lines of any uploaded code, where ```n``` is the number of input registers needed for the exercise.
