@@ -2,7 +2,7 @@
 
 * Don't forget to add a ```NOP``` after a ```MOVI```.
 * ```JALR``` does not work with a label.
-* Don't forget to and your code with ```HALT```
+* Don't forget to end your code with ```HALT```
 
 # Simulator
 * When writing instructions in the simulator, you first need to press the ```Assembly``` button at the bottom before you can run it.
