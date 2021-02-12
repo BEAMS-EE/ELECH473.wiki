@@ -13,8 +13,22 @@ If what is in the ```Content``` column is not the correct opcode for your ASM co
 * Labels should not be alone on a line, place them in front of instructions.
 
 # Online simulator
-* Many students will forget that the online simulator will erase the first ```2n``` lines of any uploaded code, where ```n``` is the number of input registers needed for the exercise.
 * Check you chose the correct exercise.
+* Many students will forget that the online simulator will erase the first ```2n``` lines of any uploaded code, where ```n``` is the number of input registers needed for the exercise.
+
+Here are some more considerations about the erasure of the first few lines:
+1. The online simulator is only needed for specific question, chosen through the drop-down list on the welcome screen.
+2. The online simulator needs to test the program for different input values, e.g. is 0 * 0 = 0 ? Is 1 * 45 = 45 ?
+To do so, it assumes the input operands (1 and 45 hereabove) are stored in some specific registers. The simulator will **replace** the first few lines of the program with `movi` instructions to load those values in the appropriate registers.
+Why overwrite the first lines and not prepend the uploaded code? So that the user can use the same trick for the offline simulator: the first lines of the program are the `movi` instructions to load the registers.
+
+For example, the question 8 of the first lab tells you that it will add the "*unsigned content of 32-bit numbers stored in
+reg4(MSB), reg3 and reg6(MSB), reg5 and writes the result in reg4(MSB), reg3.*"
+This means that the online simulator will replace the 4 * 2 = 8 first lines (4 registers are used and movi needs 2 opcodes) with `movi` instructions.
+The best way to leverage this behaviour is to mimic it offline: use the first 8 lines (in the case of question 8) to load registers 3 through 6.
+
+
+
 
 # Lab
 * By the end of the first lab, you should have answered up to question 5.
