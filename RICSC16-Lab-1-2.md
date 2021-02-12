@@ -1,6 +1,6 @@
 ## Hints for RiSC16 Labs 1 and 2
 
-4. What happens to the decimal value of a number when you shift it to the left? What's `4<<1`? `5<<1`?
+4. What happens to the value (in base 10) of a number when you shift it to the left? What's `4<<1`? `5<<1`?
 
 5. You need to use a [mask to select a bit](https://en.wikipedia.org/wiki/Mask_(computing)), don't forget you can use `MOVI`
 at any point in your code, and also remember that [`NAND` is magic](https://en.wikipedia.org/wiki/NAND_logic)!
