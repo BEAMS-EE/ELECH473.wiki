@@ -24,9 +24,11 @@ To do so, it assumes the input operands (1 and 45 hereabove) are stored in some 
 Why overwrite the first lines and not prepend the uploaded code? So that the user can use the same trick for the offline simulator: the first lines of the program are the `movi` instructions to load the registers.
 
 For example, the question 8 of the first lab tells you that it will add the "*unsigned content of 32-bit numbers stored in
-reg4(MSB), reg3 and reg6(MSB), reg5 and writes the result in reg4(MSB), reg3.*"
-This means that the online simulator will replace the 4 * 2 = 8 first lines (4 registers are used and movi needs 2 opcodes) with `movi` instructions.
-The best way to leverage this behaviour is to mimic it offline: use the first 8 lines (in the case of question 8) to load registers 3 through 6.
+reg4(MSB), reg3 and reg6(MSB), reg5 and writes the result in reg4(MSB), reg3.*" This sums up to 4 input registers needed to be filled.
+
+This means that the online simulator will replace the 4 * 2 = 8 **instructions** (4 registers are used and movi needs 2 opcodes) with `movi` instructions.
+The best way to leverage this behaviour is to mimic it offline: use the first 4 **lines** (in the case of question 8) to load registers 3 through 6.
+Beware, if you insert `nop` instructions in between your `movi`, you may not pass the online tests, as some instructions will not be overwritten by the online tool.
 
 
 
