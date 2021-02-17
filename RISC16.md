@@ -15,7 +15,7 @@ If what is in the ```Content``` column is not the correct opcode for your ASM co
 
 # Online simulator
 * Check you chose the correct exercise.
-* Many students will forget that the online simulator will erase the first ```n``` lines of any uploaded code, where ```n``` is the number of input registers needed for the exercise.
+* Many students will forget that the online simulator will erase the first ```2n``` lines of any uploaded code, where ```n``` is the number of input registers needed for the exercise.
 
 Here are some more considerations about the erasure of the first few lines:
 1. The online simulator is only needed for specific question, chosen through the drop-down list on the welcome screen.
