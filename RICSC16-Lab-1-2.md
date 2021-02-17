@@ -25,7 +25,7 @@ that fully determine the value of the carry bit? Look at the following examples 
 # Frequently Asked Questions
 
 ## The example file on the UV does not pass the online simulator tests, why is that?
-The online simulator is only for questions 8 and 9 (during the first lab). The example code given on the UV and the handout is not supposed to be tested online.
+The online simulator is only for questions 4 through 9 (`1.x`, during the first lab). The example code given on the UV and the handout is not supposed to be tested online.
 
 ## What is a test vector?
 Test vectors mean all the operands that you may want to test to assess if your code is working properly, e.g. if you make a program that shifts to the left, with what input values will you test it so that you are confident that it works as intended?
