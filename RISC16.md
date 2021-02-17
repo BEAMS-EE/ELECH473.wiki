@@ -11,7 +11,7 @@ If what is in the ```Content``` column is not the correct opcode for your ASM co
 * In the ```REGISTER BANK``` block, ```1``` and ```2``` designate the input operands, ```T``` the destination (a.k.a. target).
 * When using a label, don't put a space between the label and the column ```:```.
 * Labels should not be alone on a line, place them in front of instructions.
-* Labels should not contain any word that may also be an instruction, like "**add**ition", "**and**_here".
+* Labels should not contain any word or part of word that may also be an instruction, like "**add**ition", "**and**_here".
 
 # Online simulator
 * Check you chose the correct exercise.
