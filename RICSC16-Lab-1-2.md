@@ -22,7 +22,7 @@ that fully determine the value of the carry bit? Look at the following examples 
 
 9. How does multiplication work? Are there [multiple ways to carry a multiplication](https://en.wikipedia.org/wiki/Multiplication_algorithm)?
 
-# Frequebtly Asked Questions
+# Frequently Asked Questions
 
 ## The example file on the UV does not pass the online simulator tests, why is that?
 The online simulator is only for questions 8 and 9 (during the first lab). The example code given on the UV and the handout is not supposed to be tested online.
