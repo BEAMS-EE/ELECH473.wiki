@@ -1,6 +1,6 @@
 # Instructions
 
-* Don't forget to add a ```NOP``` after a ```MOVI```.
+* Don't forget to add a ```NOP``` after a ```MOVI``` (if you're writing your directly into the simulator).
 * ```JALR``` does not work with a label.
 * Don't forget to end your code with ```HALT```
 
