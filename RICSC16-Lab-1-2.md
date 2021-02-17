@@ -40,7 +40,7 @@ Yes.
 ## What is the `TGT` signal?
 `TGT` = `target`. It specifies the address where the result has to be written.
 
-## `BEQ` being limited to +/- 65 lines jump, how can we jump farther using a label?
+## `BEQ` being limited to +63/-64 lines jump, how can we jump farther using a label?
 If you want to jump more than 63 lines, you can either have an intermediate `BEQ`, meaning you put a `beq 0,0` somewhere so that it first jumps there and then to your actual value.
 Otherwise you would have to use `jalr`, and put the memory address in a register before jumping, you cannot use a label because it would require that you use `movi` to put a label in a register, which is not implemented.
 
