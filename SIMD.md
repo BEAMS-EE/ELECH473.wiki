@@ -12,3 +12,5 @@ __asm__ __volatile__(
   );
 ```
 
+## My image output is shifted at some point
+Check that you read/write in binary by specifying `rb` and `wb` in `fread` and `fwrite`.
