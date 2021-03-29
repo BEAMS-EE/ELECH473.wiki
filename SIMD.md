@@ -14,3 +14,12 @@ __asm__ __volatile__(
 
 ## My image output is shifted at some point
 Check that you read/write in binary by specifying `rb` and `wb` in `fread` and `fwrite`.
+
+## I get `Exception code c0000005`, what's up with that?
+On Windows, "Exception code `c0000005` is the code for an access violation".
+
+Most probable reasons: 
+
+ 1. You are using an instruction that reads 128 bits of aligned memory, but the operand you provide is unaligned. Use a memory operand that is aligned or use an instruction that do not require aligned memory
+
+ 2. You are reading/writing outside of allocated memory (eg. you have an array of 3 elements, and you read/write to array[3])
