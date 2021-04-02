@@ -19,6 +19,7 @@ This setting is located in `Settings > Debugger... > Default > Executable path`
 - To have more info on why the debugging does not work, enable full logs in
 `Settings > > Debugger... > Common > Full (Debug) log`
 - Make sure you're compiling with the `-g` flag.
+- If you have multiple installations of MinGW, uninstall all those not necessary.
 
 ## My image output is shifted at some point
 Check that you read/write in binary by specifying `rb` and `wb` in `fread` and `fwrite`.
