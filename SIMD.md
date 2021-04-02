@@ -12,6 +12,14 @@ __asm__ __volatile__(
   );
 ```
 
+## The debugger does not work, what can I do?
+- Make sure the path is correct, it should point to `gdb.exe` or a similar file.
+This setting is located in `Settings > Debugger... > Default > Executable path`
+- Make sure you don't have accented characters in you project path, such as `éèêçàâ`, etc.
+- To have more info on why the debugging does not work, enable full logs in
+`Settings > > Debugger... > Common > Full (Debug) log`
+- Make sure you're compiling with the `-g` flag.
+
 ## My image output is shifted at some point
 Check that you read/write in binary by specifying `rb` and `wb` in `fread` and `fwrite`.
 
