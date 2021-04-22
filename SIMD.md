@@ -32,3 +32,10 @@ Most probable reasons:
  1. You are using an instruction that reads 128 bits of aligned memory, but the operand you provide is unaligned. Use a memory operand that is aligned or use an instruction that do not require aligned memory
 
  2. You are reading/writing outside of allocated memory (eg. you have an array of 3 elements, and you read/write to array[3])
+
+## My code works in "Debug" mode, but not in "Release"
+Check that the compilation flags are not the culprits here.
+Disable them all and check their influence one by one.
+Don't forget to **clean** your build between each compilation.
+
+Also, in CodeBlocks, "Optimize even more (for speed) [-O2]" and "-O2" are not exactly the same. The first one applies the flag at an earlier stage than the second, sometimes leading to malfunctions in the compiled executable.
