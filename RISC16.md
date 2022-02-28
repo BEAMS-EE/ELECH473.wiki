@@ -30,6 +30,15 @@ This means that the online simulator will replace the 4 * 2 = 8 **instructions**
 The best way to leverage this behaviour is to mimic it offline: use the first 4 **lines** (in the case of question 8) to load registers 3 through 6.
 Beware, if you insert `nop` instructions in between your `movi`, you may not pass the online tests, as some instructions will not be overwritten by the online tool.
 
+## Labels
+Don't leave a label alone on its line, it might pose problem when "assembling" the instructions.
+
+```ASM
+label:
+       addi 1,1,1 // BAD
+
+label: addi 1,1,1 // GOOD
+```
 
 
 
