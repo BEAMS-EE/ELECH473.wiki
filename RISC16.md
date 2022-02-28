@@ -48,3 +48,12 @@ label: addi 1,1,1 // GOOD
 * Labs 1 & 2: ```risc16.jar``` or ```RiSC16_seq.jar```.
 Lab 3: ```RiSC16asm.jar```.
 Lab 4: ```RiSC16_pipeline.jar```.
+
+
+# CPI
+## How do we compare sequential and pipelined architectures, CPI-wise?
+There are two schools of thought depending if you consider a *cycle of execution* or a *clock cycle*.
+
+1. In the purely sequential architecture (first three labs), we can see the execution as the sequence of pipeline stages, without any two stages able to be executed at the same time. Each instruction would need to go through the five stages before the next instruction can get to work. In this scenario, we would need 5 *cycles* per instruction, i.e. `CPI = 5 = depth`.
+2. In the sequential architecture, each instruction needs exactly 20 half-clock cycles. However, in the pipelined architecture, each stage needs 14 half-clock cycles. This means that if we have a CPI = 1, we would actually only be `20/14 = 1.43` times faster.
+With a CPI of `x`, the acceleration factor would become `20/(14*x)`.
