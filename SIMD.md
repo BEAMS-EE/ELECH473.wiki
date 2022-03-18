@@ -46,8 +46,9 @@ The list of available instructions and their description can be found at: https:
 
 ## Registers
 Two different types of registers should be used in this lab:
-# 1. 32-bits general-purpose registers:
+### 1. 32-bits general-purpose registers:
 ![image](https://user-images.githubusercontent.com/37769583/159026211-8918aba4-dfb2-445a-82bb-9e6490b76023.png) 
-# 2. 128 bits xmm registers (xmm0 to xmm7) which must be used in the case of SIMD instructions.
+### 2. 128 bits xmm registers (xmm0 to xmm7):
+They must be used in the case of SIMD instructions.
 
 
