@@ -46,3 +46,5 @@ The list of available instructions and their description can be found at: https:
 
 ## Registers
 Two different types of registers should be used in this lab
+![image](https://user-images.githubusercontent.com/37769583/159023494-0d01b8a0-c361-4a18-b748-43a797f0c82b.png)
+
