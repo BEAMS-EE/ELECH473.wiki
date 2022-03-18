@@ -39,3 +39,10 @@ Disable them all and check their influence one by one.
 Don't forget to **clean** your build between each compilation.
 
 Also, in CodeBlocks, "Optimize even more (for speed) [-O2]" and "-O2" are not exactly the same. The first one applies the flag at an earlier stage than the second, sometimes leading to malfunctions in the compiled executable.
+
+# AT&T syntax
+## Instruction list 
+The list of available instructions and their description can be found at: https://www.felixcloutier.com/x86/
+
+## Registers
+Two different types of registers should be used in this lab
