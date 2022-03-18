@@ -40,6 +40,8 @@ Don't forget to **clean** your build between each compilation.
 
 Also, in CodeBlocks, "Optimize even more (for speed) [-O2]" and "-O2" are not exactly the same. The first one applies the flag at an earlier stage than the second, sometimes leading to malfunctions in the compiled executable.
 
+
+
 # AT&T 
 ## Instruction list 
 The list of available instructions and their description can be found at: https://www.felixcloutier.com/x86/
@@ -55,6 +57,27 @@ They must be used in the case of SIMD instructions.
 * Register names should be preceded by %% 
 * Immediates should be preceded by $ 
  
+## In the clobbers, what should we put in the `output` and `input` lines?
+The output line will hold any variable to which you will *write*.
+The input line will hold any variable that you will *read*.
+
+```ASM
+    "mov %[in], %%rsi\n"
+    "mov %[out], %%rax\n"
+    "mov %[l], %%rcx;\n"
+    "movdqu (%%rsi), %%xmm7\n"
+    "movdqu %%xmm7, (%%rax)\n"
+    "add $16, %%rsi\n"
+    "sub $16, %%rcx\n"
+    ://outputs
+    :[in]"m" (inbuffer), [out]"m" (outbuffer), [l]"m" (length) //inputs
+    : "rax", "rsi", "rcx", "xmm7" //clobbers
+```
+
+In the above code snippet, we *read* three variables and thus need to add them on the second line.
+However, even though we have an `outbuffer` variable, we do not *write* into it directly.
+We use the address it contains to write into the memory directly.
+This slight difference is crucial.
 
 
 
