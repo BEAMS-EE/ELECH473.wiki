@@ -45,6 +45,9 @@ Also, in CodeBlocks, "Optimize even more (for speed) [-O2]" and "-O2" are not ex
 The list of available instructions and their description can be found at: https://www.felixcloutier.com/x86/
 
 ## Registers
-Two different types of registers should be used in this lab
-![image](https://user-images.githubusercontent.com/37769583/159023494-0d01b8a0-c361-4a18-b748-43a797f0c82b.png)
+Two different types of registers should be used in this lab:
+# 1. 32-bits general-purpose registers:
+![image](https://user-images.githubusercontent.com/37769583/159026211-8918aba4-dfb2-445a-82bb-9e6490b76023.png) 
+# 2. 128 bits xmm registers (xmm0 to xmm7) which must be used in the case of SIMD instructions.
+
 
