@@ -40,7 +40,7 @@ Don't forget to **clean** your build between each compilation.
 
 Also, in CodeBlocks, "Optimize even more (for speed) [-O2]" and "-O2" are not exactly the same. The first one applies the flag at an earlier stage than the second, sometimes leading to malfunctions in the compiled executable.
 
-# AT&T syntax
+# AT&T 
 ## Instruction list 
 The list of available instructions and their description can be found at: https://www.felixcloutier.com/x86/
 
@@ -50,5 +50,12 @@ Two different types of registers should be used in this lab:
 ![image](https://user-images.githubusercontent.com/37769583/159026211-8918aba4-dfb2-445a-82bb-9e6490b76023.png) 
 ### 2. 128 bits xmm registers (xmm0 to xmm7):
 They must be used in the case of SIMD instructions.
+
+## Syntax 
+* Register names should be preceded by %% 
+* Immediates should be preceded by $ 
+ 
+
+
 
 
