@@ -79,6 +79,5 @@ However, even though we have an `outbuffer` variable, we do not *write* into it 
 We use the address it contains to write into the memory directly.
 This slight difference is crucial.
 
-
-
-
+## Can I convert from AT&T to Intel and vice versa?
+[Here is a Python script](https://github.com/parastuffs/AT-T_Intelx86_converter) aiming at converting from one syntax to the other.
