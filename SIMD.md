@@ -33,6 +33,8 @@ Most probable reasons:
 
  2. You are reading/writing outside of allocated memory (eg. you have an array of 3 elements, and you read/write to array[3])
 
+ 3. You are using incorrect register size, try using 32-bits (`e*`) instead of 64-bits (`r*`) registers.
+
 ## My code works in "Debug" mode, but not in "Release"
 Check that the compilation flags are not the culprits here.
 Disable them all and check their influence one by one.
