@@ -93,3 +93,7 @@ This slight difference is crucial.
 
 ## How can I convert the RAW image into a PNG?
 `convert -size 1024x1024 -depth 8 gray:escher.raw escher.png`
+
+## Which GCC compilation flags should we use?
+For a "debug mode" compilation, use `-g`. For a "release mode" compilation, use `-02 -s`.
+You can go fancy and try other flags as well if you want to benchmark their impact on the performance.
