@@ -92,4 +92,4 @@ This slight difference is crucial.
 `convert -size 512x512 -depth 8 Angela_512x512.jpg gray:Angela_512x512.raw`
 
 ## How can I convert the RAW image into a PNG?
-`convert -size 1024x1024 -depth 8 gray:escher.raw escher.bmp`
+`convert -size 1024x1024 -depth 8 gray:escher.raw escher.png`
