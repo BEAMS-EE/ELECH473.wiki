@@ -83,6 +83,16 @@ However, even though we have an `outbuffer` variable, we do not *write* into it 
 We use the address it contains to write into the memory directly.
 This slight difference is crucial.
 
+## How do I offset a pointer address?
+Let's say you want to access a value that is 1024 bytes further than your base address stored in register `esi`.
+The generic syntax is the following: `signed-offset(base,index,scale)` in which some elements can be omitted.
+There are thus basically two ways to offset an address:
+
+1. Using a constant value: `1024(%esi)`
+2. Using another register containing the offset: `(%esi, %eax)`
+
+You can find more details [here](https://csiflabs.cs.ucdavis.edu/~ssdavis/50/att-syntax.htm)
+
 ## Can I convert from AT&T to Intel and vice versa?
 [Here is a Python script](https://github.com/parastuffs/AT-T_Intelx86_converter) aiming at converting from one syntax to the other.
 
