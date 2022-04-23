@@ -11,6 +11,7 @@ __asm__ __volatile__(
   /* Your code here */
   );
 ```
+* Check that you read/write in binary by specifying `rb` and `wb` in fread and fwrite.
 
 ## The debugger does not work, what can I do?
 - Make sure the path is correct, it should point to `gdb.exe` or a similar file.
